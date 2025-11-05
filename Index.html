@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Text Animation</title>
+  <style>
+    body {
+      background-color: #111;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .typewriter {
+      font-family: 'Courier New', Courier, monospace;
+      font-size: 2em;
+      color: #00ffcc;
+      white-space: nowrap;
+      overflow: hidden;
+      border-right: 3px solid #00ffcc;
+      width: 0;
+      animation: typing 4s steps(30, end) forwards, blink 0.7s step-end infinite, colorChange 6s ease-in-out infinite alternate;
+    }
+
+    @keyframes typing {
+      from { width: 0 }
+      to { width: 17ch }
+    }
+
+    @keyframes blink {
+      0%, 100% { border-color: transparent }
+      50% { border-color: #00ffcc }
+    }
+
+    @keyframes colorChange {
+      0%   { color: #00ffcc; border-color: #00ffcc; }
+      25%  { color: #ff00cc; border-color: #ff00cc; }
+      50%  { color: #ffcc00; border-color: #ffcc00; }
+      75%  { color: #00ccff; border-color: #00ccff; }
+      100% { color: #00ffcc; border-color: #00ffcc; }
+    }
+  </style>
+</head>
+<body>
+  <div class="typewriter">Hello, CSS Animations!</div>
+</body>
+</html>
